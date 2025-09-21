@@ -1,0 +1,37 @@
+nohup: ignoring input
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+Failed to load sentiment analyzer: name 'torch' is not defined
+ * Serving Flask app 'main'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://169.254.0.21:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+Failed to load sentiment analyzer: name 'torch' is not defined
+ * Debugger is active!
+ * Debugger PIN: 329-103-040
+Error creating startup: The current Flask app is not registered with this 'SQLAlchemy' instance. Did you forget to call 'init_app', or did you create multiple 'SQLAlchemy' instances?
+127.0.0.1 - - [18/Sep/2025 05:52:41] "[35m[1mPOST /api/startups HTTP/1.1[0m" 500 -
+ * Detected change in '/home/ubuntu/ai_analyst_system/src/models/startup.py', reloading
+ * Restarting with stat
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+Failed to load sentiment analyzer: name 'torch' is not defined
+ * Debugger is active!
+ * Debugger PIN: 329-103-040
+127.0.0.1 - - [18/Sep/2025 05:53:05] "[35m[1mPOST /api/startups HTTP/1.1[0m" 201 -
+127.0.0.1 - - [18/Sep/2025 05:53:08] "POST /api/startups/1/documents HTTP/1.1" 200 -
+127.0.0.1 - - [18/Sep/2025 05:53:11] "POST /api/startups/1/process HTTP/1.1" 200 -
+127.0.0.1 - - [18/Sep/2025 05:53:16] "GET /api/startups/1/report HTTP/1.1" 200 -
+10.11.46.1 - - [18/Sep/2025 06:05:41] "HEAD / HTTP/1.1" 200 -
+10.11.46.1 - - [18/Sep/2025 06:05:41] "GET / HTTP/1.1" 200 -
+10.219.132.1 - - [18/Sep/2025 06:50:30] "GET / HTTP/1.1" 200 -
+10.219.132.1 - - [18/Sep/2025 06:50:30] "GET /assets/index-C3YGz8kv.css HTTP/1.1" 200 -
+10.219.132.1 - - [18/Sep/2025 06:50:30] "GET /assets/index-vctEEWR8.js HTTP/1.1" 200 -
+10.219.132.1 - - [18/Sep/2025 06:50:32] "GET /api/startups HTTP/1.1" 200 -
+10.219.132.1 - - [18/Sep/2025 06:50:32] "GET /favicon.ico HTTP/1.1" 200 -
